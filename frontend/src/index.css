@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: smooth font + body reset */
+body {
+  font-family: 'Inter', sans-serif;
+}
+/* Smooth transitions for cards */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* Hero background gradient */
+.hero-gradient {
+  background: linear-gradient(135deg, #EF4444, #F87171);
+}
+
+/* CSS variables for theme per user palette */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 10%;
+  --primary: 214 52% 26%; /* #1F3A64 */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 90%;
+  --secondary-foreground: 222 47% 10%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 100 50% 46%; /* #66B032 */
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 214 32% 91%;
+  --input: 214 32% 91%;
+  --ring: 214 52% 26%;
+}
+
+.dark {
+  --background: 0 0% 11%; /* #1D1D1D */
+  --foreground: 0 0% 88%; /* #E0E0E0 */
+  --card: 0 0% 15%;
+  --card-foreground: 0 0% 88%;
+  --popover: 0 0% 15%;
+  --popover-foreground: 0 0% 88%;
+  --primary: 214 52% 26%; /* #1F3A64 */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 20%;
+  --secondary-foreground: 0 0% 88%;
+  --muted: 0 0% 20%;
+  --muted-foreground: 0 0% 70%;
+  --accent: 100 50% 46%; /* #66B032 */
+  --accent-foreground: 0 0% 10%;
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 0 85% 97%;
+  --border: 0 0% 22%;
+  --input: 0 0% 22%;
+  --ring: 214 52% 26%;
+}
+
